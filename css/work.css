@@ -129,9 +129,9 @@
     }
 
     .project-category {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+      /* display: inline-flex; */
+      /* align-items: center; */
+      /* gap: 6px; */
       font-size: .75rem;
       color: var(--primary);
       margin-bottom: 9px
@@ -278,9 +278,9 @@
       color: var(--primary);
       border: 1px solid var(--primary-50);
       border-radius: 999px;
-      padding: 6px 11px;
+      padding: 6px 11px 6px 0;
       font-size: .76rem;
-      margin-bottom: 13px
+      /* margin-bottom: 13px */
     }
 
     .modal-project-title {

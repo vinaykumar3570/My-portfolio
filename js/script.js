@@ -23,8 +23,8 @@ showMenu("nav-menu", "nav-toggle");
 const typedTextSpan = document.querySelector(".typed-text");
 const cursorSpan = document.querySelector(".cursor");
 
-const textArray = ["Frontend Developer.", "UI Designer.",
-"Web Developer."];
+// const textArray = ["Frontend Developer.", "UI Designer.", "Web Developer."];
+const textArray = ["UI/UX Designer.", "Graphic Designer.", "Frontend Developer."];
 const typingDelay = 200;
 const erasingDelay = 100;
 const newTextDelay = 2000; // Delay between current and next text
