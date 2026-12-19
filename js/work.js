@@ -13,22 +13,15 @@
         gallery: [], tags: ["HTML", "CSS", "Bootstrap", "Responsive UI"],
         live: "https://edustage-site-work.netlify.app", github: "https://github.com/vinaykumar3570/EduStage-Website", year: "2026"
       },
-      // {
-      //   id: 3, title: "Travel Explorer Landing Page", category: "frontend", categoryLabel: "Frontend Development",
-      //   description: "A travel discovery interface with immersive imagery, destination cards and a responsive layout.",
-      //   image: "images/projects/project3.jpg",
-      //   gallery: [], tags: ["HTML", "CSS", "JavaScript"],
-      //   live: "https://example.com", github: "https://github.com/", year: "2026"
-      // },
       {
-        id: 4, title: "Gym Website", category: "frontend", categoryLabel: "Frontend Development",
+        id: 3, title: "Gym Website", category: "frontend", categoryLabel: "Frontend Development",
         description: "A modern fitness website developed to showcase gym facilities, workout programs, and fitness services. Features an engaging visual layout, organized content sections, and a responsive design that provides a consistent browsing experience on desktop and mobile devices.",
         image: "images/projects/project4.jpg",
         gallery: [], tags: ["HTML", "CSS", "JavaScript", "Bootstrap"],
         live: "https://gym-site-work.netlify.app/", github: "https://github.com/vinaykumar3570/Gym-Website", year: "2026"
       },
       {
-        id: 5, title: "Magazine Covers", category: "graphic", categoryLabel: "Graphic Design",
+        id: 4, title: "Magazine Covers", category: "graphic", categoryLabel: "Graphic Design",
         description: "A creative collection of magazine cover designs exploring typography, visual composition, image selection, and editorial layouts. Each design focuses on creating an attractive visual hierarchy while maintaining a consistent and professional magazine aesthetic.",
         image: "images/projects/magazine3.jpg",
         gallery: [
@@ -40,7 +33,7 @@
         ], tags: ["Photoshop", "Fashion", "Cover Page"], year: "2026"
       },
       {
-        id: 6, title: "Social Media Posts", category: "graphic", categoryLabel: "Graphic Design",
+        id: 5, title: "Social Media Posts", category: "graphic", categoryLabel: "Graphic Design",
         description: "A collection of promotional social media designs created for different products and brands. The designs focus on eye-catching visuals, creative typography, product presentation, and effective color combinations to create engaging digital marketing content.",
         image: "images/projects/airpods.jpg",
         gallery: [
@@ -52,20 +45,10 @@
           "images/projects/gaming-headphone.jpg",
           "images/projects/nike-shoes.jpg",
           "images/projects/web-design.jpg",
-          // "images/projects/olay-cream.jpg",
         ], tags: ["Poster", "Social Media", "Photoshop"], year: "2026"
       },
-      // {
-      //   id: 7, title: "Laddu Packaging", category: "graphic", categoryLabel: "Product & Ad Design",
-      //   description: "A product advertising art direction concept focused on dramatic lighting, a premium mood and clear product storytelling.",
-      //   image: "images/projects/laddu-pack-3d.jpg",
-      //   gallery: [
-      //     "images/projects/laddu-packaging.jpg",
-      //     "images/projects/laddu.jpg"
-      //   ], tags: ["Product Ad", "Photoshop", "Art Direction"], year: "2026"
-      // },
       {
-        id: 8, title: "Face Wash Packaging", category: "graphic", categoryLabel: "Product & Ad Design",
+        id: 6, title: "Face Wash Packaging", category: "graphic", categoryLabel: "Product & Ad Design",
         description: "A product packaging and advertising design project focused on creating an attractive visual presentation for a skincare product. Includes packaging concepts, label design, product visualization, and promotional graphics with attention to branding and visual consistency.",
         image: "images/projects/face-wash-3d.jpg",
         gallery: [
@@ -76,7 +59,7 @@
         ], tags: ["Product Ad", "Design", "Photoshop", "Illustrator"], year: "2026"
       },
       {
-        id: 9, title: "Earbuds Packaging", category: "graphic", categoryLabel: "Product & Ad Design",
+        id: 7, title: "Earbuds Packaging", category: "graphic", categoryLabel: "Product & Ad Design",
         description: "A creative product packaging design concept for wireless earbuds, focusing on modern packaging aesthetics, product presentation, typography, and visual hierarchy. Designed to communicate product features through a clean and appealing visual presentation.",
         image: "images/projects/earbuds-packaging-3d.jpg",
         gallery: [
@@ -84,6 +67,34 @@
           "images/projects/earbuds-poster.jpg"
         ],
         tags: ["Product Ad", "Design", "Photoshop", "Illustrator"], year: "2026"
+      },
+      {
+        id: 8, title: "Gym Website UI Design", category: "ui-design", categoryLabel: "UI/UX Design",
+        description: "A modern gym website UI/UX design focused on creating a visually appealing and user-friendly experience. Features intuitive navigation, clean layouts, and well-organized sections to showcase fitness programs, gym facilities, and membership plans across desktop and mobile devices.",
+        image: "images/projects/Gym/thumbnail.jpg",
+        gallery: [
+          "images/projects/Gym/home.jpg",
+          "images/projects/Gym/about.jpg",
+          "images/projects/Gym/gallery.jpg",
+          "images/projects/Gym/pricing.jpg",
+          "images/projects/Gym/contact.jpg"
+        ],
+        tags: ["Product Ad", "Design", "Photoshop", "Illustrator"],
+        live: "https://www.figma.com/design/5jKVGElvvKYo6R8eHs58MQ/Gym-Website", year: "2026"
+      },
+      {
+        id: 9, title: "Technova Website UI Design", category: "ui-design", categoryLabel: "UI/UX Design",
+        description: "A modern technology company website UI/UX design focused on creating a seamless and user-friendly digital experience. Features a clean interface, intuitive navigation, visually engaging layouts, and well-organized sections to present company information, digital services, and business solutions effectively across desktop and mobile devices.",
+        image: "images/projects/Technova/thumbnail.jpg",
+        gallery: [
+          "images/projects/Technova/home.jpg",
+          "images/projects/Technova/about.jpg",
+          "images/projects/Technova/project.jpg",
+          "images/projects/Technova/service.jpg",
+          "images/projects/Technova/contact.jpg"
+        ],
+        tags: ["Product Ad", "Design", "Photoshop", "Illustrator"],
+        live: "https://www.figma.com/design/zCSNSV2ed9hoafSFQm1bGR/Technova", year: "2026"
       },
       // {
       //   id: 10, title: "Event Promo Edit", category: "video", categoryLabel: "Video Editing",
@@ -171,7 +182,7 @@
         videoBtn.type = "button";
         videoBtn.addEventListener("click", () => showVideo(p));
         actions.appendChild(videoBtn);
-      } else if (p.category === "frontend") {
+      } else if (p.category === "frontend" || p.category === "ui-design") {
         if (p.live) actions.appendChild(makeLink(p.live, "Live Preview", "bi-box-arrow-up-right", "btn-blue"));
         if (p.github) actions.appendChild(makeLink(p.github, "GitHub", "bi-github", "btn-outline-blue"));
       } else {
