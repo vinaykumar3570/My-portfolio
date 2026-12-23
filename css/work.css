@@ -4,7 +4,7 @@
 
     body {
       margin: 0;
-      background: radial-gradient(ellipse at 12% 0%, #0b2030 0, transparent 38%), radial-gradient(ellipse at 100% 90%, #0b2130 0, transparent 34%), var(--tertiary);
+      /* background: radial-gradient(ellipse at 12% 0%, #0b2030 0, transparent 38%), radial-gradient(ellipse at 100% 90%, #0b2130 0, transparent 34%), var(--tertiary); */
       color: var(--white);
       font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif
     }
@@ -161,7 +161,7 @@
       color: #d3e7f8;
       border: 1px solid rgba(88, 155, 204, .3);
       background: rgba(16, 43, 64, .58);
-      padding: 5px 9px;
+      padding: 5px 12px;
       border-radius: 999px
     }
 

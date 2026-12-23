@@ -42,7 +42,8 @@ h4 {
 /* Contact Section  */
 /* Minimal Glass Effect */
 .glass {
-    background: rgba(255, 255, 255, 0.05);
+    /* background: rgba(255, 255, 255, 0.05); */
+    background: rgba(13, 27, 42, 0.3);
     backdrop-filter: blur(12px);
     border: 1px solid rgba(255, 255, 255, 0.1);
     transition: all .4s;
@@ -127,7 +128,7 @@ h4 {
     min-height: 66px;
     padding: 8px 16px 8px 8px;
 
-    background: var(--second-bg);
+    /* background: var(--second-bg); */
     border: 1px solid rgba(75, 135, 170, 0.13);
     border-radius: 9px;
 
@@ -167,7 +168,7 @@ h4 {
 
 .skill-card:hover {
     transform: translateY(-3px);
-    background: rgba(11, 40, 66, 0.95);
+    /* background: rgba(11, 40, 66, 0.95); */
     border-color: rgba(40, 165, 255, 0.7);
 }
 
@@ -413,10 +414,11 @@ div.fs-5 {
     position: relative;
     padding: 20px 24px;
     margin-bottom: 22px;
-    background: var(--second-bg);
+    background: rgba(13, 27, 42, 0.5);
     border-radius: 10px;
     transition: transform 0.25s, background 0.25s;
-    border: 1px solid transparent;
+    border: 1px solid var(--dark-hover-color);
+    transition: .5s;
 }
 
 .edu-item:last-child {
@@ -434,11 +436,12 @@ div.fs-5 {
     background: var(--tertiary);
     border: 2px solid var(--primary);
     border-radius: 50%;
+    transition: .5s;
 }
 
 .edu-item:hover {
     transform: translatey(-4px);
-    background: #0a1521;
+    /* background: #0a1521; */
     border: 1px solid var(--primary);
     /* outline: 2px solid var(--primary); */
 }

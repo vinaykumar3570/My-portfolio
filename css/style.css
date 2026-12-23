@@ -61,6 +61,7 @@ body {
   position: absolute;
   top: 0;
   left: 0;
+  z-index: -2;
 }
 
 h2 {
@@ -89,14 +90,16 @@ header {
   transform: scale(2);
   filter: blur(150px);
 }
+
 .circle1 {
   top: 20%;
   left: 10%;
 }
+
 .circle2 {
-  bottom: 20%;
-  /* top: 100%;; */
+  bottom: 0%;
   right: 10%;
+  /* display: none; */
 }
 
 .bg-img {
@@ -121,14 +124,16 @@ section.hero {
 }
 
 @media (max-width: 900px) {
-  .circle{
+  .circle {
     opacity: .3;
   }
 }
+
 @media (max-width: 500px) {
   section.hero {
     height: 90vh;
   }
+
   .bg-img {
     height: 100vh;
   }
@@ -140,14 +145,18 @@ span.typed-text {
 }
 
 /* Cursor follow animation  */
-span#cursor {
+span#cursorFollow {
   height: 180px;
   width: 180px;
-  background: rgba(255, 255, 255, 0.2);
-  filter: blur(100px);
+  background: rgba(101, 211, 255, .3);
+  filter: blur(90px);
   border-radius: 50%;
-  position: absolute;
   z-index: -1;
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  will-change: transform;
 }
 
 /* Glassmorphism Effect */
@@ -169,17 +178,21 @@ span#cursor {
   border: none;
   transition: 0.3s;
 }
+
 .btn-primary:hover {
   background: var(--secondary);
 }
+
 .btn-primary:active {
   background: red;
 }
+
 .btn-outline-primary {
   background: var(--dark-color);
   border: 1px solid var(--secondary);
   color: #fff;
 }
+
 .btn-outline-primary:hover {
   background: var(--dark-hover-color);
   border: 1px solid var(--primary);

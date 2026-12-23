@@ -1,9 +1,12 @@
 // Cursor follow animation JS
-let cursor = document.getElementById("cursor");
+let cursor = document.getElementById("cursorFollow");
 
 window.addEventListener("mousemove", (e) => {
-  cursor.style.top = e.pageY - 100 + "px";
-  cursor.style.left = e.pageX - 100 + "px";
+  // cursor.style.top = e.pageY - 85 + "px";
+  // cursor.style.left = e.pageX - 85 + "px";
+
+   cursor.style.transform =
+            `translate(${e.clientX - 90}px, ${e.clientY - 90}px)`;
 });
 
 /*=============== SHOW MENU ===============*/

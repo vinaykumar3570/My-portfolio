@@ -71,7 +71,7 @@
       {
         id: 8, title: "Gym Website UI Design", category: "ui-design", categoryLabel: "UI/UX Design",
         description: "A modern gym website UI/UX design focused on creating a visually appealing and user-friendly experience. Features intuitive navigation, clean layouts, and well-organized sections to showcase fitness programs, gym facilities, and membership plans across desktop and mobile devices.",
-        image: "images/projects/Gym/thumbnail.jpg",
+        image: "images/projects/Gym/thumbnail.webp",
         gallery: [
           "images/projects/Gym/home.jpg",
           "images/projects/Gym/about.jpg",
@@ -79,13 +79,13 @@
           "images/projects/Gym/pricing.jpg",
           "images/projects/Gym/contact.jpg"
         ],
-        tags: ["Product Ad", "Design", "Photoshop", "Illustrator"],
+        tags: ["UI Design", "Figma", "Prototyping"],
         live: "https://www.figma.com/design/5jKVGElvvKYo6R8eHs58MQ/Gym-Website", year: "2026"
       },
       {
         id: 9, title: "Technova Website UI Design", category: "ui-design", categoryLabel: "UI/UX Design",
-        description: "A modern technology company website UI/UX design focused on creating a seamless and user-friendly digital experience. Features a clean interface, intuitive navigation, visually engaging layouts, and well-organized sections to present company information, digital services, and business solutions effectively across desktop and mobile devices.",
-        image: "images/projects/Technova/thumbnail.jpg",
+        description: "A modern technology website UI/UX design focused on creating a seamless and user-friendly digital experience. Features a clean interface, intuitive navigation, visually engaging layouts, and well-organized sections to present company information, digital services, and business solutions.",
+        image: "images/projects/Technova/thumbnail.webp",
         gallery: [
           "images/projects/Technova/home.jpg",
           "images/projects/Technova/about.jpg",
@@ -93,7 +93,7 @@
           "images/projects/Technova/service.jpg",
           "images/projects/Technova/contact.jpg"
         ],
-        tags: ["Product Ad", "Design", "Photoshop", "Illustrator"],
+        tags: ["UI Design", "Figma", "Prototyping"],
         live: "https://www.figma.com/design/zCSNSV2ed9hoafSFQm1bGR/Technova", year: "2026"
       },
       // {
@@ -182,9 +182,11 @@
         videoBtn.type = "button";
         videoBtn.addEventListener("click", () => showVideo(p));
         actions.appendChild(videoBtn);
-      } else if (p.category === "frontend" || p.category === "ui-design") {
+      } else if (p.category === "frontend") {
         if (p.live) actions.appendChild(makeLink(p.live, "Live Preview", "bi-box-arrow-up-right", "btn-blue"));
         if (p.github) actions.appendChild(makeLink(p.github, "GitHub", "bi-github", "btn-outline-blue"));
+      }else if (p.category === "ui-design") {
+        if (p.live) actions.appendChild(makeLink(p.live, "Figma Link", "bi-box-arrow-up-right", "btn-blue"));
       } else {
         const galleryNote = document.createElement("span");
         galleryNote.className = "small text-white-50 align-self-center";
